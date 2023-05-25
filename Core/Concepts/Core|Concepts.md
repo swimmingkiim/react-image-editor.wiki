@@ -16,7 +16,7 @@ Since this project is planning to be turn into npm package, I'll use different t
     - [Text](#text)
     - [Brush](#brush)
 
-![Data Structure](../../Data-Structure.png)
+![Data Structure](https://github.com/swimmingkiim/react-image-editor/blob/main/screenshots/Data-Structure.png?raw=true)
 # Canvas
 **Canvas** is where every visual editing is in placed. **Canvas** is a top concept of all other concepts.
 
