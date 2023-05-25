@@ -24,7 +24,7 @@ Since this project is planning to be turn into npm package, I'll use different t
 **Data** is current data which is related to current view. While a **Canvas** can have multiple **Tab**s, **Data** refers to the very current data that user can see on the screen at the moment.
 
 # History
-**History** is a set of **Data** logs. There are three section, `previous`, `present`, `future`. Each section is a simple array that has elements of **Data*.
+**History** is a set of **Data** logs. There are three section, `previous`, `present`, `future`. Each section is a simple array that has elements of **Data**.
 This domain is responsible for managing right work history sequences.
 
 # Tab
