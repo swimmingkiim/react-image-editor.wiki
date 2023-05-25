@@ -4,7 +4,7 @@ This wiki explains how react-image-editor works, including core concepts, featur
 
 # Index
 1. Core
-    1. Concepts
-    1. Features
-    1. Logics
+    1. [Concepts](https://github.com/swimmingkiim/react-image-editor/wiki/Core#concepts)
+    1. [Features](https://github.com/swimmingkiim/react-image-editor/wiki/Core#features)
+    1. [Logics](https://github.com/swimmingkiim/react-image-editor/wiki/Core#logics)
 1. How to use
